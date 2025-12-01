@@ -1,0 +1,36 @@
+.home-container {
+  width: 100%;
+  min-height: 100vh; /* This makes it full-screen height */
+}
+
+.home-container {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #dfe9ff, #f3f6ff);
+}
+
+.home-container h1 {
+  font-size: 48px;
+  color: #333;
+}
+
+.home-container p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #555;
+}
+
+.explore-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 18px;
+  background: #0056ff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.explore-btn:hover {
+  background: #0041c4;
+}
