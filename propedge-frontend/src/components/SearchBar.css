@@ -1,0 +1,32 @@
+.searchbar-container {
+  display: flex;
+  gap: 10px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  width: fit-content;
+  margin: 20px auto;
+}
+
+.searchbar-container input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 220px;
+  font-size: 15px;
+}
+
+.searchbar-container button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.searchbar-container button:hover {
+  background: #0047c0;
+}

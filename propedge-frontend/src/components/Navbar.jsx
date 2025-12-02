@@ -1,25 +1,16 @@
-import "./Navbar.css";
+import { Link } from "react-router-dom";
+import "./navbar.css";
 
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <h1 className="logo">PropEdge</h1>
+      <h2 className="logo">PropEdge</h2>
 
-      <ul className="nav-links">
-        <li>Home</li>
-        <li>Properties</li>
-        <li>Agents</li>
-        <li>Contact</li>
-      </ul>
-
-      <li>
-  <a href="/login" className="login-btn">Login</a>
-</li>
-
-       <li>
-  <a href="/signup" className="signup-btn">Signup</a>
-</li>
-
+      <div className="nav-links">
+        <Link to="/">Home</Link>
+        <Link to="/login">Login</Link>
+        <Link to="/signup">Signup</Link>
+      </div>
     </nav>
   );
 }

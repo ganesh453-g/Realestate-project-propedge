@@ -1,0 +1,38 @@
+.hero {
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  margin-left: 50px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.search-box {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: none;
+  width: 200px;
+}
+
+.search-box button {
+  background: #1e90ff;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 6px;
+  border: none;
+}

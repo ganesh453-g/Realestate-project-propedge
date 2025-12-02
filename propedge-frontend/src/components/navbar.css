@@ -1,60 +1,41 @@
 .navbar {
-  background: white;
-  padding: 15px 25px;
+  width: 100%;
+  background: #0d2340;
+  padding: 15px 40px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+  justify-content: space-between;
+  color: white;
 }
 
 .logo {
-  color: #0056ff;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: bold;
 }
 
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 25px;
+  gap: 35px;
 }
 
-.nav-links li {
-  cursor: pointer;
-  color: #333;
-  font-size: 18px;
-  transition: color 0.3s;
-}
-
-.nav-links li:hover {
-  color: #0056ff;
-}
-
-.login-btn {
-  background: #0056ff;
+.nav-links a {
   color: white;
-  border: none;
-  padding: 8px 15px;
-  font-size: 16px;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-.login-btn:hover {
-  background: #0041c4;
-}
-.signup-btn {
-  padding: 8px 16px;
-  background: white;
-  color: #007bff;
-  border: 2px solid #007bff;
-  border-radius: 6px;
   text-decoration: none;
-  font-weight: 600;
-  transition: 0.3s ease;
+  font-size: 16px;
 }
 
-.signup-btn:hover {
-  background: #007bff;
+.btn-login {
+  color: white;
+  border: 1px solid white;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.btn-signup {
+  background: #1e90ff;
+  padding: 8px 16px;
+  margin-left: 10px;
+  border-radius: 6px;
   color: white;
 }

@@ -1,22 +1,22 @@
-import { Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./Home";
-import Signup from "./Signup";
-import Login from "./Login"; // we will create this now
+import Signup from "./signup";
+import Login from "./login";
 
-function App() {
+export default function App() {
   return (
-    <>
+    <BrowserRouter>
       <Navbar />
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/login" element={<Login />} />
       </Routes>
+
       <Footer />
-    </>
+    </BrowserRouter>
   );
 }
-
-export default App;

@@ -1,36 +1,103 @@
-.home-container {
+/* === HERO SECTION === */
+.hero {
   width: 100%;
-  min-height: 100vh; /* This makes it full-screen height */
-}
-
-.home-container {
-  text-align: center;
-  padding: 100px 20px;
-  background: linear-gradient(to right, #dfe9ff, #f3f6ff);
-}
-
-.home-container h1 {
-  font-size: 48px;
-  color: #333;
-}
-
-.home-container p {
-  margin-top: 10px;
-  font-size: 18px;
-  color: #555;
-}
-
-.explore-btn {
-  margin-top: 20px;
-  padding: 12px 20px;
-  font-size: 18px;
-  background: #0056ff;
-  border: none;
+  height: 300px;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("https://i.ibb.co/W0x1ZJ1/house-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   color: white;
-  border-radius: 6px;
-  cursor: pointer;
+  text-align: center;
 }
 
-.explore-btn:hover {
-  background: #0041c4;
+.hero h1 {
+  font-size: 38px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* === MIDDLE SECTION (MAP + LOGIN BOX) === */
+.middle-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px;
+}
+
+.login-box {
+  width: 300px;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.login-box h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: royalblue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-btn:hover {
+  background: #0b3fc7;
+}
+
+.map-box {
+  width: 500px;
+}
+
+.map-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* === RESPONSIVE LAYOUT === */
+@media (max-width: 900px) {
+  .middle-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .map-box {
+    width: 90%;
+  }
+
+  .login-box {
+    width: 90%;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .middle-section {
+    padding: 20px;
+  }
 }
