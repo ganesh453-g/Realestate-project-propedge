@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <div className="hero" style={{ backgroundImage: `url(${heroImg})` }}>
       <div className="hero-content">
-        <h1>FIND YOUR DREAM HOME</h1>
+        <h1>FIND YOUR DREAM PROPERTY</h1>
 
         <div className="search-box">
           <input type="text" placeholder="City, Address, or ZIP" />

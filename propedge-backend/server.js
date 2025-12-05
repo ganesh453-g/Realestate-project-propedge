@@ -3,6 +3,11 @@ import dotenv from "dotenv";
 import cors from "cors";
 import connectDB from "./config/db.js";
 import userRoutes from "./routes/userRoutes.js";
+import propertyRoutes from "./routes/propertyRoutes.js";
+
+
+
+
 
 dotenv.config();
 connectDB();
@@ -10,6 +15,8 @@ connectDB();
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use("/api/properties", propertyRoutes);
+
 
 app.get("/", (req, res) => {
   res.send("Backend API is running");

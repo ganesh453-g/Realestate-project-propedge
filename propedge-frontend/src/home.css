@@ -1,16 +1,15 @@
-/* === HERO SECTION === */
 .hero {
   width: 100%;
-  height: 300px;
+  height:550px;
   background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
-    url("https://i.ibb.co/W0x1ZJ1/house-bg.jpg");
+    url("https://i.pinimg.com/1200x/73/03/19/73031945131dbdae583c2d989c192aee.jpg");
   background-size: cover;
   background-position: center;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  color: white;
+  color:white;
   text-align: center;
 }
 
@@ -44,7 +43,7 @@
 }
 
 .login-box input {
-  width: 100%;
+  width: 90%;
   padding: 12px;
   margin-bottom: 12px;
   border-radius: 8px;
@@ -52,7 +51,7 @@
 }
 
 .login-btn {
-  width: 100%;
+  width: 40%;
   padding: 12px;
   background: royalblue;
   color: white;
